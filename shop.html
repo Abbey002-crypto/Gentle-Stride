@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<!-- Gentle Stride Website | Student: SSEMANDA ABDU (2026-B071-24944) -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Gentle Stride</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/jpeg"href="images/logo.jpeg">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/logo.jpeg" alt="Gentle Stride Logo">
+            Gentle <span>Stride</span>
+        </a>
+        <button class="menu-toggle" onclick="toggleMenu()">Menu</button>
+        <nav id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html" class="active">Shop</a>
+            <a href="why-us.html">Why Us</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">Our Collection</h1>
+        <p class="subtitle">Filter by category and tap any item to order directly on WhatsApp.</p>
+
+        <!-- <AI TOOL> -->
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterProducts('all', this)">All Items</button>
+            <button class="filter-btn" onclick="filterProducts('shoes', this)">Shoes</button>
+            <button class="filter-btn" onclick="filterProducts('sneakers', this)">Sneakers</button>
+            <button class="filter-btn" onclick="filterProducts('sandals', this)">Sandals</button>
+            <button class="filter-btn" onclick="filterProducts('watches', this)">Watches</button>
+            <button class="filter-btn" onclick="filterProducts('clutches', this)">Clutches</button>
+        </div>
+
+        <p id="item-count" class="item-count">Showing 12 product(s)</p>
+
+        <div class="product-grid">
+            <div class="product-card" data-category="shoes">
+                <img src="images/black-oxford-shoe.jpeg" alt="Black Oxford Shoe">
+                <div class="card-info">
+                    <h3>Black Oxford Shoe</h3>
+                    <p class="price">UGX 180,000</p>
+                    <p>Genuine polished leather for formal events.</p>
+                    <button class="btn-order" onclick="orderWhatsApp('Black Oxford Shoe', '180,000')">Order on
+                        WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="shoes">
+                <img src="images/brown-leather-loafers.jpeg" alt="Brown Leather Loafers">
+                <div class="card-info">
+                    <h3>Brown Leather Loafers</h3>
+                    <p class="price">UGX 150,000</p>
+                    <p>Smart slip-on comfort for long office days.</p>
+                    <button class="btn-order" onclick="orderWhatsApp('Brown Leather Loafers', '150,000')">Order on
+                        WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="sneakers">
+                <img src="images/white-leather-sneakers.jpeg" alt="White Leather Sneakers">
+                <div class="card-info">
+                    <h3>White Leather Sneakers</h3>
+                    <p class="price">UGX 130,000</p>
+                    <p>Clean sneakers that pair with jeans or chinos.</p>
+                    <button class="btn-order" onclick="orderWhatsApp('White Leather Sneakers', '130,000')">Order on
+                        WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="sneakers">
+                <img src="images/street-runner-sneakers.jpg" alt="Street Runner Sneakers">
+                <div class="card-info">
+                    <h3>Street Runner Sneakers</h3>
+                    <p class="price">UGX 95,000</p>
+                    <p>Lightweight, cushioned sole for daily wear.</p>
+                    <button class="btn-order" onclick="orderWhatsApp('Street Runner Sneakers', '95,000')">Order on
+                        WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="sandals">
+                <img src="images/tan-leather-sandals.jpeg" alt="Tan Leather Sandals">
+                <div class="card-info">
+                    <h3>Tan Leather Sandals</h3>
+                    <p class="price">UGX 80,000</p>
+                    <p>Stylish leather straps for warm weekends.</p>
+                    <button class="btn-order" onclick="orderWhatsApp('Tan Leather Sandals', '80,000')">Order on
+                        WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="sandals">
+                <img src="images/black-slide-sandals.jpeg" alt="Black Classic Slides">
+                <div class="card-info">
+                    <h3>Black Classic Slides</h3>
+                    <p class="price">UGX 55,000</p>
+                    <p>Easy, comfortable slides for everyday use.</p>
+                    <button class="btn-order" onclick="orderWhatsApp('Black Classic Slides', '55,000')">Order on
+                        WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="watches">
+                <img src="images/gold-tone-steel-watch.jpeg" alt="Gold-Tone Steel Watch">
+                <div class="card-info">
+                    <h3>Gold-Tone Steel Watch</h3>
+                    <p class="price">UGX 250,000</p>
+                    <p>A bold stainless-steel watch for big occasions.</p>
+                    <button class="btn-order" onclick="orderWhatsApp('Gold-Tone Steel Watch', '250,000')">Order on
+                        WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="watches">
+                <img src="images/black-minimal-watch.jpeg" alt="Black Minimal Watch">
+                <div class="card-info">
+                    <h3>Black Minimal Watch</h3>
+                    <p class="price">UGX 160,000</p>
+                    <p>Clean black strap for an executive finish.</p>
+                    <button class="btn-order" onclick="orderWhatsApp('Black Minimal Watch', '160,000')">Order on
+                        WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="clutches">
+                <img src="images/black-leather-clutch.jpg" alt="Black Leather Clutch">
+                <div class="card-info">
+                    <h3>Black Leather Clutch</h3>
+                    <p class="price">UGX 90,000</p>
+                    <p>Carry your phone, cards, and keys neatly.</p>
+                    <button class="btn-order" onclick="orderWhatsApp('Black Leather Clutch', '90,000')">Order on
+                        WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="clutches">
+                <img src="images/tan-envelope-clutch.jpg" alt="Tan Envelope Clutch">
+                <div class="card-info">
+                    <h3>Tan Envelope Clutch</h3>
+                    <p class="price">UGX 70,000</p>
+                    <p>Relaxed leather pouch for casual outings.</p>
+                    <button class="btn-order" onclick="orderWhatsApp('Tan Envelope Clutch', '70,000')">Order on
+                        WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="clutches">
+                <img src="images/wrist-clutch-bag.jpg" alt="Black wrist clutch Bag">
+                <div class="card-info">
+                    <h3>Black wrist clutch Bag</h3>
+                    <p class="price">UGX 80,000</p>
+                    <p>Relaxed leather pouch for casual outings.</p>
+                    <button class="btn-order" onclick="orderWhatsApp('Black wrist clutch Bag', '80,000')">Order on
+                        WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="clutches">
+                <img src="images/black-vintage-clutch.jpg" alt="Black Vintage Clutch Bag">
+                <div class="card-info">
+                    <h3>Black Vintage Clutch Bag</h3>
+                    <p class="price">UGX 70,000</p>
+                    <p>Relaxed leather pouch for casual outings.</p>
+                    <button class="btn-order" onclick="orderWhatsApp('Black Vintage Clutch Bag', '70,000')">Order on
+                        WhatsApp</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h3>Gentle <span>Stride</span></h3>
+                <p>Refined Comfort, Timeless Style.</p>
+                <p>Genuine men's shoes, watches, and clutches delivered nationwide.</p>
+            </div>
+            <div>
+                <h4>Opening Hours</h4>
+                <p>Mon - Sat: 8:00 AM - 7:00 PM<br>Sunday: 9:00 AM - 5:00 PM</p>
+            </div>
+            <div>
+                <h4>Contact Us</h4>
+                <p>
+                    WhatsApp: <a href="https://wa.me/256755856662">0755 856 662</a><br>
+                    Call: <a href="tel:+256755856662">0755 856 662 | 0750 305305</a><br>
+                    TikTok: <a href="https://www.tiktok.com/@gentle.stride">@gentle.stride</a><br>
+                    Email: <a href="mailto:mbabaliabdu78@gmail.com">mbabaliabdu78@gmail.com</a>
+                </p>
+            </div>
+        </div>
+        <p class="copyright">Website by Ssemanda Abdu (2026-B071-24944) | Stride &amp; Code Web Studio</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

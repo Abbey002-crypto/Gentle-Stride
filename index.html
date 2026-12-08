@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<!-- Gentle Stride Website | Student: SSEMANDA ABDU (2026-B071-24944) -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Gentle Stride</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/jpeg"href="images/logo.jpeg">
+</head>
+
+<body>
+
+    <!-- Navigation Links Header -->
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/logo.jpeg" alt="Gentle Stride Logo">
+            Gentle <span>Stride</span>
+        </a>
+        <button class="menu-toggle" onclick="toggleMenu()">Menu</button>
+        <nav id="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="why-us.html">Why Us</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Banner(top Section Introduction) -->
+    <section class="banner">
+        <div class="banner-text">
+            <p class="tagline">REFINED COMFORT, TIMELESS STYLE</p>
+            <h1>Step Into Confidence Every Single Day.</h1>
+            <p>Discover genuine leather shoes, bold watches, and sleek men's clutches at honest prices. Delivered across
+                the country in packaging worth keeping.</p>
+            <div class="banner-buttons">
+                <a href="shop.html" class="btn-gold">Explore Collection</a>
+                <a href="https://wa.me/256755856662" target="_blank" class="btn-outline">Chat on WhatsApp</a>
+            </div>
+        </div>
+        <div class="banner-images">
+            <img src="images/black-oxford-shoe.jpeg" alt="Black Oxford Shoe">
+            <img src="images/gold-tone-steel-watch.jpeg" alt="Gold Watch">
+        </div>
+    </section>
+
+    <!-- Highlights Section for why men Choose Gentle stride -->
+    <section class="container">
+        <h2 class="section-title">Why Men Choose Gentle Stride</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>100% Genuine</h3>
+                <p>Every shoe, watch, and clutch is authentic and quality-checked before dispatch.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Luxury Packaging</h3>
+                <p>Every order arrives neatly packed in our signature gift-ready box.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Fair Prices</h3>
+                <p>Sharp, executive style without inflated retail markups.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Free Fitting Help</h3>
+                <p>Unsure of your size? We help you pick the right fit before delivery.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Style Finder Section for different occasions -->
+    <section class="quiz-section">
+        <div class="container">
+            <h2>Find Your Perfect Match</h2>
+            <p>Pick your occasion and budget below to see a recommended item.</p>
+
+            <div class="quiz-controls">
+                <div>
+                    <label for="occasion">Occasion:</label>
+                    <select id="occasion">
+                        <option value="wedding">Wedding / Formal Event</option>
+                        <option value="office">Office &amp; Business</option>
+                        <option value="casual">Weekend &amp; Casual</option>
+                        <option value="gift">Special Gift</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="budget">Maximum Budget (UGX):</label>
+                    <select id="budget">
+                        <option value="80000">Up to UGX 80,000</option>
+                        <option value="150000">Up to UGX 150,000</option>
+                        <option value="300000">Above UGX 150,000</option>
+                    </select>
+                </div>
+
+                <button type="button" class="btn-gold" onclick="findStyleMatch()">Get Recommendation</button>
+            </div>
+
+            <div id="quiz-output" class="quiz-output" style="display: none;">
+                <img id="match-img" src="" alt="Recommended Product">
+                <div>
+                    <h3 id="match-title"></h3>
+                    <p id="match-price" class="price"></p>
+                    <p id="match-desc"></p>
+                    <br>
+                    <a id="match-link" href="#" target="_blank" class="btn-gold">Order on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h3>Gentle <span>Stride</span></h3>
+                <p>Refined Comfort, Timeless Style.</p>
+                <p>Genuine men's shoes, watches, and clutches delivered nationwide.</p>
+            </div>
+            <div>
+                <h4>Opening Hours</h4>
+                <p>Mon - Sat: 8:00 AM - 7:00 PM<br>Sunday: 9:00 AM - 5:00 PM</p>
+            </div>
+            <div>
+                <h4>Contact Us</h4>
+                <p>
+                    WhatsApp: <a href="https://wa.me/256755856662">0755 856 662</a><br>
+                    Call: <a href="tel:+256755856662">0755 856 662 | 0750 305305</a><br>
+                    TikTok: <a href="https://www.tiktok.com/@gentle.stride">@gentle.stride</a><br>
+                    Email: <a href="mailto:mbabaliabdu78@gmail.com">mbabaliabdu78@gmail.com</a>
+                </p>
+            </div>
+        </div>
+        <p class="copyright">Website by Ssemanda Abdu (2026-B071-24944) | Stride &amp; Code Web Studio</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
